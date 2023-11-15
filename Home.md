@@ -1,0 +1,9 @@
+Welcome to the automation_test wiki!
+swit_message_testswit_message_test
+
+swit_message_test
+
+
+swit_message_testswit_message_test
+
+swit_message_test
